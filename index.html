@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore the color spaces, metadata, and tags inside ICC profiles. ICC Profile Inspector for Windows, macOS, and Photoshop.">
+<title>ICC Profile Inspector</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<header class="shell header">
+  <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span>ICC Profile Inspector</a>
+  <nav aria-label="Main navigation"><a href="#features">Features</a><a href="#downloads">Downloads</a><a href="#source">GitHub</a></nav>
+</header>
+<main id="top">
+  <section class="shell hero" aria-labelledby="title">
+    <div class="intro">
+      <p class="eyebrow">COLOR MANAGEMENT UTILITY</p>
+      <h1 id="title">ICC Profile<br>Inspector<span>.</span></h1>
+      <p class="lede">Inspect ICC profile tags, organize your profile library, and compare printer gamuts in interactive 3D CIELAB.</p>
+      <div class="actions"><a class="button primary" href="#downloads">Explore downloads</a><a class="button secondary" href="#features">See what’s inside</a></div>
+      <p class="platforms">Windows <span>·</span> macOS <span>·</span> Adobe Photoshop</p>
+    </div>
+    <figure class="hero-image">
+      <div class="spectrum" aria-hidden="true"></div>
+      <div class="window">
+        <div class="bar"><span class="dots" aria-hidden="true">● ● ●</span><span>Profile overview</span></div>
+        <div class="window-content">
+          <p class="filename">Display P3.icc</p>
+          <p class="filetype">ICC display profile</p>
+          <dl class="metadata"><div><dt>Device class</dt><dd>Display</dd></div><div><dt>Color space</dt><dd>RGB</dd></div><div><dt>Connection space</dt><dd>XYZ</dd></div></dl>
+          <div class="swatches" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+      <figcaption>Illustration · Sample profile overview</figcaption>
+    </figure>
+  </section>
+  <section class="section" id="features">
+    <div class="shell feature-grid">
+      <div>
+        <p class="eyebrow">PROFILE STRUCTURE</p>
+        <h2>Read the profile<br>behind the color.</h2>
+        <dl class="features">
+          <div><dt>Identify the profile</dt><dd>See its device class, color space, and profile connection space.</dd></div>
+          <div><dt>Explore individual tags</dt><dd>Find entries that describe the profile, define its white point, and store tone response curves.</dd></div>
+          <div><dt>Compare gamuts in 3D</dt><dd>Orbit and zoom two D50 CIELAB gamuts, reveal the comparison wireframe through the primary surface, and export samples as CSV. Volume and overlap are sampled convex-hull estimates.</dd></div>
+          <div><dt>Organize a profile library</dt><dd>Browse folders, search and sort profile files, and group them into categories.</dd></div>
+        </dl>
+      </div>
+      <figure class="tag-figure">
+        <div class="window">
+          <div class="bar">Sample RGB profile</div>
+          <div class="table-wrap">
+            <table><caption>Tag directory</caption><thead><tr><th scope="col">Signature</th><th scope="col">Meaning</th></tr></thead>
+            <tbody><tr><th scope="row"><code>desc</code></th><td>Profile description</td></tr><tr><th scope="row"><code>wtpt</code></th><td>Media white point</td></tr><tr><th scope="row"><code>rXYZ</code></th><td>Red matrix column</td></tr><tr><th scope="row"><code>rTRC</code></th><td>Red tone response curve</td></tr></tbody></table>
+          </div>
+        </div>
+        <figcaption>Illustration · Example ICC tag directory</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="shell downloads" id="downloads">
+    <p class="eyebrow">DOWNLOADS</p>
+    <h2>Choose your platform.</h2>
+    <div class="cards">
+      <article><span class="platform-icon" aria-hidden="true">⊞</span><h3>Windows</h3><p>Desktop edition with GPU rendering and a CPU fallback. Choose the setup installer or portable ZIP.</p><a class="release" href="https://github.com/pmatra/Printer-Profile-Inspector/releases/latest">Latest Windows release</a></article>
+      <article><span class="platform-icon" aria-hidden="true">⌘</span><h3>macOS</h3><p>Preview for macOS 15 or later with CPU rendering. Apple Silicon and Intel builds are available through GitHub Actions.</p><a class="release" href="https://github.com/pmatra/Printer-Profile-Inspector/blob/main/MACOS.md#build-and-download">Mac preview instructions</a><br><a class="release" href="https://github.com/pmatra/Printer-Profile-Inspector/actions/workflows/macos.yml">macOS builds</a></article>
+      <article><span class="platform-icon ps" aria-hidden="true">Ps</span><h3>Photoshop</h3><p>Developer preview for Photoshop 28.0 or later on Windows and macOS. Load the developer ZIP with Adobe UXP Developer Tools.</p><a class="release" href="https://github.com/pmatra/Photoshop-ICC-Gamut-Inspector/releases">Photoshop releases</a><br><a class="release" href="https://github.com/pmatra/Photoshop-ICC-Gamut-Inspector#install-in-photoshop">Installation instructions</a></article>
+    </div>
+    <div id="source" class="actions">
+      <a class="button secondary" href="https://github.com/pmatra/Printer-Profile-Inspector">Desktop on GitHub</a>
+      <a class="button secondary" href="https://github.com/pmatra/Photoshop-ICC-Gamut-Inspector">Photoshop on GitHub</a>
+      <a class="button secondary" href="https://github.com/pmatra/Printer-Profile-Inspector/releases">Desktop release history</a>
+    </div>
+  </section>
+</main>
+<footer class="shell footer"><a class="brand" href="#top"><span class="mark" aria-hidden="true"></span>ICC Profile Inspector</a><a href="#top">Back to top</a></footer>
+</body>
+</html>
+
